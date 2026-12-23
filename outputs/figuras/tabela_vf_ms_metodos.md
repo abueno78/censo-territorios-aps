@@ -17,6 +17,7 @@
 | Estab. de ensino | 5 | 5 | 5 | +0,0% | 4 | 5 | 4 | +0,0% |
 | Estab. de saúde | 1 | 1 | 1 | +0,0% | 2 | 3 | 5 | -60,0% |
 | Estab. religiosos | 15 | 15 | 10 | +50,0% | 8 | 8 | 7 | +14,3% |
-| População, Grade Estatística 2022 (referência) | 4.831 | | | | 8.773 | | | |
+| População, Grade Estatística 2022 (referência) | 4.831 |  |  |  | 8.773 |  |  |  |
+| População, HRSL 2018 (referência independente) | 5.720 |  |  |  | 7.449 |  |  |  |
 
-Notas: A = setor inteiro para a US que contém o centroide; B = ponderação por área; C = método do projeto (fator CNEFE de data/composicao_com_hrsl.csv; contagens CNEFE feitas ponto a ponto no polígono, como em agrega_territorio.py). Dif. A x C = (A − C)/C, ou diferença em pontos percentuais para proporções. Soma das diferenças de população por setor entre A e C: 617 hab. em Vila Fátima e 526 em Mato Sampaio; saldo líquido −91 e +83. Gerado por modulos/figura_exemplo_vf_ms.py.
+Notas: A = setor inteiro para a US que contém o centroide; B = ponderação por área; C = método do projeto (fator CNEFE de data/composicao_com_hrsl.csv; contagens CNEFE feitas ponto a ponto no polígono, como em agrega_territorio.py). Dif. A x C = (A − C)/C, ou diferença em pontos percentuais para proporções. Soma das diferenças de população por setor entre A e C: Vila Fátima 617 hab. (saldo -91); Mato Sampaio 526 hab. (saldo +83). Gerado por modulos/figura_exemplo_par_us.py.
